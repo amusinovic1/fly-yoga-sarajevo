@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Fly Yoga Sarajevo, studio na Grbavici. Grupni treninzi na svili i dječiji rođendani po dogovoru.">
+  <meta name="theme-color" content="#392743">
+  <title>Fly Yoga Sarajevo · Studio na Grbavici</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+  <header class="header"><div class="shell header-inner">
+    <a class="brand" href="#sadrzaj" aria-label="Fly Yoga Sarajevo, početna"><span>Fly <i>Yoga</i></span><small>Sarajevo</small></a>
+    <nav aria-label="Glavna navigacija"><a href="#treninzi">Treninzi</a><a href="#rodjendani">Rođendani</a><a href="#lokacija">Lokacija</a></nav>
+    <a class="button header-cta" href="https://sportin.app/signup/fly-yoga">Rezerviši trening</a>
+  </div></header>
+  <main id="sadrzaj">
+    <section class="hero" aria-labelledby="hero-title"><div class="shell hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Studio za žene · Grbavica</p>
+        <h1 id="hero-title">Pokret.<br><em>U zraku.</em></h1>
+        <p>Fly Yoga i Fly Fitness na visećem platnu. Grupni treninzi za ravnotežu, snagu i pokretljivost u studiju na Grbavici.</p>
+        <div class="actions"><a class="button primary" href="#treninzi">Pogledaj treninge</a><a class="text-link" href="#rodjendani">Rođendan na svili</a></div>
+      </div>
+      <figure class="hero-photo"><img src="assets/hero.webp" srcset="assets/hero-mobile.webp 650w, assets/hero.webp 1200w" sizes="(max-width: 740px) 93vw, 57vw" width="1200" height="804" alt="Vježba na ljubičastom platnu pred muralom s krilima u studiju Fly Yoga" fetchpriority="high"></figure>
+    </div></section>
+    <div class="studio-strip"><div class="shell strip-grid"><a href="#lokacija"><strong>Fly studio na Grbavici</strong><span>Behdžeta Mutevelića do broja 5</span></a><a href="https://sportin.app/en/venue/fly-yoga"><strong>Grupni treninzi</strong><span>Raspored i rezervacije na Sportinu</span></a><a href="#rodjendani"><strong>Fly Birthday Party</strong><span>Vikendom, po dogovoru</span></a></div></div>
+
+    <section class="section shell programs" id="treninzi" aria-labelledby="class-title">
+      <div class="program-copy"><p class="eyebrow">Grupni treninzi</p><h2 id="class-title">Prvi put na svili?</h2><p>Na treninzima se koristi viseće platno. Fly Yoga spaja položaje, balans i istezanje. Fly Fitness stavlja veći naglasak na aktivne vježbe snage i stabilnosti.</p><p>Za prvi dolazak možete pitati studio koji vam termin i program odgovaraju. Aktuelni termini su na Sportinu.</p><div class="actions"><a class="button primary" href="https://sportin.app/signup/fly-yoga">Rezerviši preko Sportina</a><a class="text-link" href="https://sportin.app/en/venue/fly-yoga">Profil studija na Sportinu</a></div></div>
+      <img src="assets/group.webp" width="900" height="600" alt="Grupni trening s platnima u više boja u Fly studiju" loading="lazy">
+    </section>
+
+    <section class="birthday" id="rodjendani" aria-labelledby="birthday-title"><div class="shell birthday-grid">
+      <div class="birthday-copy"><p class="eyebrow">Fly Birthday Party</p><h2 id="birthday-title">Rođendan na svili.</h2><p>Druženje, igra na svili i uvod u fly pokrete s instruktorom. Najava studija navodi uzrast od 8 godina i vikend termine po dogovoru.</p><p>Studio potvrđuje termin, uzrast, broj mjesta, trajanje i cijenu prije rezervacije.</p><a class="text-link" href="https://www.instagram.com/fly_yoga_sarajevo/">Piši studiju na Instagramu</a><img src="assets/silks.webp" width="850" height="567" alt="Platna raznih boja tokom treninga u Fly studiju" loading="lazy"></div>
+      <div class="form-card" id="form-card" hidden>
+        <form id="birthday-form"><h3>Upit za rođendan</h3>
+          <div class="fields">
+            <label><span>Željeni datum <small>(opcionalno)</small></span><input type="date" id="date" aria-describedby="date-hint"></label>
+            <label>Željeni dio dana<select id="slot"><option value="">Svejedno</option><option>Prijepodne</option><option>Poslijepodne</option></select></label>
+            <p id="date-hint" class="full hint">Odaberite subotu ili nedjelju, ili ostavite datum prazan.</p>
+            <label>Uzrast slavljenika<input type="number" id="age" min="1" max="17" step="1" inputmode="numeric" required></label>
+            <label>Broj djece<input type="number" id="children" min="1" step="1" inputmode="numeric" required></label>
+            <p id="age-hint" class="full hint" aria-live="polite" hidden></p>
+            <label class="full"><span>Pitanje ili napomena <small>(opcionalno)</small></span><textarea id="notes" rows="2" maxlength="240" placeholder="Npr. šta je uključeno i koliko traje proslava?"></textarea></label>
+          </div>
+          <button class="button primary" type="submit">Pripremi poruku</button>
+        </form>
+        <div id="draft" class="draft" hidden><h3 tabindex="-1">Nacrt upita</h3><pre id="draft-text"></pre><div class="actions"><button class="button primary" id="copy" type="button">Kopiraj poruku</button><a class="button" href="https://www.instagram.com/fly_yoga_sarajevo/">Otvori Instagram</a><button class="text-link" type="button" id="edit">Uredi</button></div><p id="copy-status" role="status"></p></div>
+      </div>
+    </div></section>
+
+    <section class="section shell location" id="lokacija" aria-labelledby="location-title">
+      <div><p class="eyebrow">Fly Yoga Sarajevo</p><h2 id="location-title">Vidimo se na Grbavici.</h2><address>Behdžeta Mutevelića do broja 5, Sarajevo</address><div class="actions"><a class="button primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=43.8487606%2C18.3927957">Upute do studija</a><a class="text-link" href="https://www.instagram.com/fly_yoga_sarajevo/">@fly_yoga_sarajevo</a></div></div>
+      <div class="location-aside"><details><summary>Gdje provjeriti termine treninga?</summary><p>Aktuelni raspored i mjesta provjerite u <a href="https://sportin.app/en/venue/fly-yoga">profilu studija na Sportinu</a>.</p></details><details><summary>Šta je uključeno u rođendan?</summary><p>Broj djece, trajanje, cijenu i sadržaj dogovorite sa studijem putem Instagram poruke.</p></details><details id="map"><summary>Prikaži mapu</summary><div id="map-canvas"></div></details></div>
+    </section>
+  </main>
+  <footer><div class="shell footer-inner"><p>Dizajn koncepta · Taktmera</p><nav aria-label="Izvori"><a href="https://sportin.app/en/venue/fly-yoga">Profil i fotografije studija</a><a href="https://www.gdjecemo.ba/dogadjaji/fly-birthday-party-rodjendani-sarajevo">Najava rođendana</a></nav></div></footer>
+</body>
+</html>
